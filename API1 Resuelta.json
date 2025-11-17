@@ -1,0 +1,19 @@
+{
+    "OrderID":12345,
+    "Adress":"Estrada 500",
+    "Status":"Ready",
+    "Articles":[
+        {
+            "Name":"Arroz",
+            "Price":"4000",
+            "Quantity":"1"
+            "Dangerous":"true"
+        },
+        {
+            "Name":"Lavandina",
+            "Price":"2000",
+            "Quantity":"2",
+            "Dangerous":"Dangerous"
+        }
+    ]
+}
